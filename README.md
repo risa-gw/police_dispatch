@@ -4,7 +4,9 @@ This repository develops both text-based and audio-based classifiers for retriev
 
 ## Background
 
-Theorists predict that humans react differently to observations and decisions made by machines versus those made by humans. Technological decisions often have less context than human ones but are simultaneously granted more credibility because their processes are seen as more reliable and objective. By finding instances where police get an alert from a surveillance technology, we can find examples of police reacting to technological observations and compare these examples to how police react to human observations, such as 911 calls or alerts from their fellow officers. This project is a first step in analyzing how much credibility police give information from surveillance technology versus humans. 
+Sociological theorists predict that humans react differently to observations and decisions made by machines versus those made by humans. Technological decisions often have less context than human ones but are simultaneously granted more credibility because their processes are seen as more reliable and objective. By finding instances where police get an alert from a surveillance technology, we can find examples of police reacting to technological observations and compare these examples to how police react to human observations, such as 911 calls or alerts from their fellow officers. This project is a first step in analyzing how much credibility police give information from surveillance technology versus humans. 
+
+The raw data for this task (police dispatcher audio recordings) are availible publically online through Broadcastify, however they have not been uploaded to this repo out of concern for the sensitive nature of the information contained in the transcripts. I use police dispatcher recordings from 3 different cities (Indianapolis, IN; Sacramento, CA; Toledo, OH) on 3 different days. 
 
 ## Data processing pipeline
 
