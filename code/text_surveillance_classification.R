@@ -158,9 +158,14 @@ metrics_by_feed <- read_csv(here("results", "text", "text_surveillance_test_pred
 
 # table
 metrics_by_feed %>%
-  kable(col.names = c("", names(.)[-1]), digits = 2, format.args = list(big.mark = ","), align = "c") %>%
+  kable(col.names = c("", names(.)[-1]), 
+    digits = 2, 
+    format.args = list(big.mark = ","), 
+    align = "c") %>%
   kable_classic(full_width = FALSE, font_size = 25) %>%
   add_header_above(c(" " = 2, "Confusion Matrix" = 4, " " = 3)) %>%
+  add_header_above(c("Text classifier: test set performance" = 9),
+                   bold = TRUE, font_size = 32, line = FALSE) %>%
   row_spec(1, bold = TRUE, extra_css = "border-bottom: 2px solid black") %>%
   footnote("TP = true positive, FP = false positive, FN = false negative, TN = true negative") %>%
   save_kable(here("results", "text", "text_surveillance_test_metrics.png"))
